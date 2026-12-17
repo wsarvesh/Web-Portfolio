@@ -1,3 +1,4 @@
+
 name: Deploy Web-Portfolio App
 
 on:
@@ -10,12 +11,10 @@ jobs:
     runs-on: self-hosted
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
       - name: Deploy on server
         run: |
           cd /srv/apps/Web-Portfolio
+
           git fetch origin main
           git reset --hard origin/main
 
